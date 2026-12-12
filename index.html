@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#190914">
+<title>For My Love Chanchal ❤️</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#190914;color:#fff5f7;font-family:Georgia,serif;overflow-x:hidden}
+:root{--wine:#190914;--rose:#f49ab9;--pink:#ffc7d9;--gold:#e9c58d;--muted:#eacbd6}
+button{font-family:inherit;cursor:pointer}
+#loader{position:fixed;inset:0;z-index:1000;background:#190914;display:flex;align-items:center;justify-content:center;color:#ffb8d0;font-size:25px;transition:opacity .7s,visibility .7s}
+#loader.hide{opacity:0;visibility:hidden}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 20px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#702744 0%,#351426 48%,#190914 100%)}
+.hero:before{content:"";position:absolute;width:280px;height:280px;border:1px solid #e9c58d44;border-radius:50%;box-shadow:0 0 80px #e9c58d20}
+.top-label{color:var(--gold);font-size:11px;letter-spacing:5px;margin-bottom:30px;z-index:1}
+.heart{font-size:65px;filter:drop-shadow(0 0 20px #ff7ca8);animation:beat 1.5s infinite;z-index:1}
+@keyframes beat{50%{transform:scale(1.2)}}
+.hero h1{font-size:clamp(40px,11vw,75px);color:var(--pink);text-shadow:0 0 30px #ff75a5;margin:20px 0 5px;z-index:1}
+.hero h2{color:var(--gold);font-size:clamp(35px,9vw,60px);font-style:italic;margin-bottom:20px;z-index:1}
+.hero p{color:#f8dbe5;line-height:1.9;z-index:1}
+.gold-line{width:75px;height:2px;background:var(--gold);margin:25px auto}
+.btn{display:inline-block;background:linear-gradient(135deg,#a42e60,#ec7fa6);border:1px solid #ffd0df;color:white;border-radius:40px;padding:15px 28px;margin:12px 5px;font-size:15px;box-shadow:0 0 25px #eb679b55;transition:.3s}
+.btn:active{transform:scale(.95)}
+.music-btn{position:fixed;z-index:200;right:15px;bottom:18px;border:1px solid #f4c2d4;background:#57213d;color:white;padding:12px 17px;border-radius:30px;box-shadow:0 0 15px #ff8db655}
+section{padding:75px 20px;text-align:center}
+.dark-section{background:#260f1d}
+.label{color:var(--gold);letter-spacing:4px;font-size:11px;margin-bottom:17px}
+h3.section-title{color:var(--pink);font-size:clamp(27px,7vw,38px);margin-bottom:25px}
+.text{max-width:650px;margin:auto;color:var(--muted);font-size:17px;line-height:2.1}
+.text strong{color:#ffb8d0}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;max-width:720px;margin:35px auto}
+.photo-card{background:linear-gradient(145deg,#54233e,#29101e);padding:7px;border:1px solid #b87591;border-radius:18px;box-shadow:0 10px 30px #0006;overflow:hidden}
+.photo-card img{width:100%;height:230px;object-fit:cover;display:block;border-radius:12px;transition:transform .5s}
+.photo-card:hover img{transform:scale(1.06)}
+.photo-card p{padding:12px 3px 7px;font-size:13px;color:#ffd1df}
+.card{max-width:620px;margin:30px auto;padding:35px 23px;border:1px solid #b46b89;border-radius:22px;background:linear-gradient(145deg,#ffffff12,#ffffff04);box-shadow:0 12px 35px #0005}
+.card p{color:#f5dce5;line-height:2.1;font-size:16px}
+.card .highlight{color:#ffb8d0;font-size:24px;margin-bottom:20px}
+.letter{max-width:650px;margin:auto;background:#fff1f4;color:#59213b;padding:30px 23px;border-radius:5px 22px 5px 22px;box-shadow:0 15px 40px #0006;text-align:left}
+.letter h3{text-align:center;color:#8b3159;font-size:27px;margin-bottom:22px}
+.letter p{line-height:2.1;font-size:16px}
+.final{min-height:75vh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:radial-gradient(circle,#6a2745,#190914 75%)}
+.final h2{color:#ffc3d7;font-size:clamp(36px,9vw,57px);text-shadow:0 0 25px #ff7ca8;line-height:1.5}
+.final p{color:#f5d3df;line-height:2;margin-top:15px}
+#finalMessage{display:none;animation:reveal 1s ease;margin-top:35px}
+@keyframes reveal{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+footer{background:#10070e;padding:35px 15px;text-align:center;color:#e9b1c6;line-height:2}
+.floating{position:fixed;top:-40px;z-index:100;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:0}}
+@media(max-width:480px){.photo-card img{height:180px}section{padding:60px 17px}.text{font-size:16px}}
+</style>
+</head>
+<body>
+<div id="loader">Made With Love ❤️</div>
+<audio id="music" loop preload="auto"><source src="pixel-adventure.mp3" type="audio/mpeg"></audio>
+<button class="music-btn" id="musicBtn" onclick="toggleMusic()">🎵 Play Music</button>
+
+<header class="hero">
+ <div class="top-label">A SPECIAL SURPRISE FOR YOU</div>
+ <div class="heart">❤️</div>
+ <h1>Happy Birthday</h1>
+ <h2>Chanchal</h2>
+ <div class="gold-line"></div>
+ <p>Meri Pyaari Chanchal,<br>You make my world more beautiful.</p>
+ <button class="btn" onclick="openSurprise()">Open Your Surprise 💌</button>
+ <p style="font-size:12px;margin-top:25px">FOREVER MY LOVE ❤️</p>
+</header>
+
+<section>
+ <div class="label">A SPECIAL DAY</div>
+ <h3 class="section-title">Meri Pyaari Chanchal ❤️</h3>
+ <div class="gold-line"></div>
+ <div class="text">
+  Aaj ka din mere liye bhi bahut special hai, kyunki aaj us insaan ka birthday hai jo meri life mein bahut khaas hai.
+  <br><br>Tumhari smile mere din ko beautiful bana deti hai, tumhari khushi mere liye bahut important hai.
+  <br><br>Main bas yahi chahta hoon ki tumhari life hamesha khushiyon se bhari rahe, tumhare saare dreams poore hon aur tum hamesha aise hi muskurati raho.
+  <br><br><strong>Happy Birthday, My Love! ❤️</strong>
+ </div>
+</section>
+
+<section class="dark-section">
+ <div class="label">OUR BEAUTIFUL MEMORIES</div>
+ <h3 class="section-title">My Favourite Girl 📸</h3>
+ <div class="gold-line"></div>
+ <p class="text">Kuch photos sirf pictures nahi hoti, woh beautiful memories hoti hain.</p>
+ <div class="gallery">
+  <div class="photo-card"><img src="1697938149495.jpg" alt="Chanchal photo 1"><p>My Beautiful Girl ❤️</p></div>
+  <div class="photo-card"><img src="Snapchat-1514705175.jpg" alt="Chanchal photo 2"><p>My Favourite Smile 🌹</p></div>
+  <div class="photo-card"><img src="Snapchat-258973135.jpg" alt="Chanchal photo 3"><p>Forever Special 💗</p></div>
+  <div class="photo-card"><img src="Snapchat-865922900.jpg" alt="Chanchal photo 4"><p>My Happiness ✨</p></div>
+ </div>
+</section>
+
+<section>
+ <div class="label">FROM MY HEART</div>
+ <h3 class="section-title">A Little Message For You 💕</h3>
+ <div class="card">
+  <p class="highlight">Dear Chanchal, ❤️</p>
+  <p>Shayad main har baar apni feelings words mein express na kar paun, lekin tum mere liye bahut special ho.
+  <br><br>Tumhare dreams mere liye important hain. Tumhari happiness mere liye important hai. Aur tumhari smile hamesha special rahegi.
+  <br><br>Main perfect nahi hoon, lekin tumhe respect karna, appreciate karna aur tumhari khushi ki care karna hamesha chahta hoon.
+  <br><br>Thank You For Being You. ❤️</p>
+ </div>
+</section>
+
+<section class="dark-section">
+ <div class="label">JUST FOR YOU</div>
+ <h3 class="section-title">My Love Letter 💌</h3>
+ <div class="letter">
+  <h3>My Love ❤️</h3>
+  <p>Meri pyaari Chanchal,<br><br>Happy Birthday meri jaan! 🥹
+  <br><br>Tumhari life ka har ek din aaj ke din ki tarah beautiful ho. Tum jo bhi sapne dekho, woh sab poore hon.
+  <br><br>Kabhi apni value kam mat samajhna. Tum bahut special ho aur tum duniya ki har khushi deserve karti ho.
+  <br><br>Main chahta hoon ki tum hamesha khush raho, apne dreams achieve karo aur apni beautiful smile kabhi mat khona.
+  <br><br>Once Again, Happy Birthday My Love! ❤️
+  <br><br>With Lots Of Love,<br><strong>Your Love ❤️</strong></p>
+ </div>
+</section>
+
+<section class="final">
+ <div class="label">ONE LAST SURPRISE</div>
+ <div style="font-size:65px;margin-bottom:20px">🎂</div>
+ <h2>Happy Birthday<br>My Love!</h2>
+ <p>Tum meri life ka ek bahut beautiful part ho. Hamesha khush rehna. ❤️</p>
+ <button class="btn" onclick="showFinal()">Click For One Last Surprise 💗</button>
+ <div id="finalMessage">
+  <h2>I LOVE YOU<br>CHANCHAL ❤️</h2>
+  <p>Today, Tomorrow & Forever.<br>Always Keep Smiling, My Love! 🌹<br><br>— Your Love</p>
+ </div>
+</section>
+
+<footer>Made With Endless Love ❤️<br>Especially For My Chanchal<br><span style="color:#e9c58d">— Your Love</span></footer>
+
+<script>
+const music=document.getElementById("music");
+const musicBtn=document.getElementById("musicBtn");
+
+window.addEventListener("load",()=>{
+ setTimeout(()=>document.getElementById("loader").classList.add("hide"),700);
+ playMusic();
+});
+
+function playMusic(){
+ music.play().then(()=>{
+  musicBtn.innerHTML="🎵 Pause Music";
+ }).catch(()=>{
+  musicBtn.innerHTML="❤️ Tap to Play Music";
+ });
+}
+
+function toggleMusic(){
+ if(music.paused){playMusic();}
+ else{music.pause();musicBtn.innerHTML="🎵 Play Music";}
+}
+
+// Browser autoplay policy: if autoplay is blocked, the first user tap starts music.
+document.addEventListener("pointerdown",()=>{
+ if(music.paused) playMusic();
+},{once:true});
+
+function openSurprise(){
+ playMusic();
+ document.querySelector("section").scrollIntoView({behavior:"smooth"});
+ for(let i=0;i<20;i++) setTimeout(createHeart,i*100);
+}
+
+function showFinal(){
+ document.getElementById("finalMessage").style.display="block";
+ document.getElementById("finalMessage").scrollIntoView({behavior:"smooth",block:"center"});
+ for(let i=0;i<35;i++) setTimeout(createHeart,i*100);
+}
+
+function createHeart(){
+ const heart=document.createElement("div");
+ const symbols=["❤️","💕","💗","🌹","✨"];
+ heart.className="floating";
+ heart.innerHTML=symbols[Math.floor(Math.random()*symbols.length)];
+ heart.style.left=Math.random()*100+"vw";
+ heart.style.fontSize=(15+Math.random()*20)+"px";
+ heart.style.animationDuration=(4+Math.random()*4)+"s";
+ document.body.appendChild(heart);
+ setTimeout(()=>heart.remove(),8000);
+}
+setInterval(createHeart,850);
+</script>
+</body>
+</html>
